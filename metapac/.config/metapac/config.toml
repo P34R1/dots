@@ -1,0 +1,27 @@
+enabled_backends = ["xbps", "nix", "cargo"]
+
+# [hostname_enabled_backends]
+# pc = ["winget", "cargo"]
+# laptop = ["arch", "cargo"]
+# server = ["apt"]
+
+hostname_groups_enabled = true
+[hostname_groups]
+wsl = ["core"]
+# pc = ["relative_group", "/etc/absolute_group"]
+# laptop = ["relative_group"]
+# server = ["relative_group"]
+
+[cargo]
+locked = true
+binstall = true
+
+[nix]
+# Pass --impure to nix commands that evaluate installables.
+# Default: false
+# impure = false
+
+# Pass --accept-flake-config to nix commands that evaluate installables.
+# Default: false
+# accept_flake_config = false
+
