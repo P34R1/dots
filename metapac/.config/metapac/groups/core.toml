@@ -14,7 +14,8 @@ packages = [
 
 [nix]
 packages = [
-  { name = "nvim", options.installable = "github:p34r1/nixos#nvim" },
+  { name = "nvim", options.installable = "github:p34r1/nvim" },
+  "nix-direnv",
 ]
 
 [xbps]
@@ -23,6 +24,7 @@ packages = [
   "git",
   "jujutsu",
   "fish-shell",
+  "direnv",
   "gnupg",
   "bat",
   "entr",
