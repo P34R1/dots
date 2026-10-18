@@ -1,0 +1,34 @@
+[aliases]
+ba = ["b", "a"]
+br = ["b", "m", "-f", "bookmarks() & ancestors(@)", "-Bt", "trunk()"]
+d = ["diff"]
+
+[git]
+sign-on-push = true
+
+[revset-aliases]
+"closest_pushable(to)" = "heads(::to & mutable() & ~description(exact:\"\") & (~empty() | merges()))\n"
+
+[revsets]
+bookmark-advance-to = "closest_pushable(@)"
+
+[ui]
+default-command = [
+    "log",
+    "--no-pager",
+    "--reversed",
+    "--summary",
+    "--limit",
+    "15",
+]
+
+[user]
+email = "vincent.fortin279@gmail.com"
+name = "pearl"
+
+[signing]
+backend = "gpg"
+behavior = "drop"
+key = "F293EAC909C12FF5"
+backends.gpg.program = "gpg"
+
