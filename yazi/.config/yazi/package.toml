@@ -1,0 +1,12 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-paste"
+rev = "67cefda"
+hash = "5be02722d97561b6f7aec22429aa00be"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:piper"
+rev = "67cefda"
+hash = "d1e0499cae5f3aeb628c267616d4b682"
+
+[flavor]
+deps = []

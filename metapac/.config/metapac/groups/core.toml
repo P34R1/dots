@@ -28,4 +28,6 @@ packages = [
   "ripgrep",
   "zoxide",
   "tlrc",
+  "yazi",
+  "glow",
 ]
