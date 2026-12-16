@@ -1,35 +1,30 @@
-# [[flatpak.repos]]
-# name = "system:flathub"
-# options.url = "https://dl.flathub.org/repo/"
-#
-# [flatpak]
-# packages = [
-#   { name = "system:org.gimp.GIMP", options.remote = "flathub" },
-# ]
-
 [cargo]
 packages = [
   "metapac",
+  { name = "cargo-binstall", options = { binstall = false } }
 ]
 
 [nix]
 packages = [
   { name = "nvim", options.installable = "github:p34r1/nvim" },
+  "direnv",
   "nix-direnv",
 ]
 
 [xbps]
 packages = [
   "stow",
+  "gnupg",
   "git",
   "jujutsu",
+
   "fish-shell",
-  "direnv",
-  "gnupg",
-  "bat",
+  "just",
   "entr",
+  "bat",
   "eza",
   "jq",
+  "fd",
   "ripgrep",
   "zoxide",
   "tlrc",

@@ -8,7 +8,7 @@ enabled_backends = ["xbps", "nix", "cargo"]
 hostname_groups_enabled = true
 [hostname_groups]
 wsl = ["core"]
-# pc = ["relative_group", "/etc/absolute_group"]
+laptop = ["core", "desktop"]
 # laptop = ["relative_group"]
 # server = ["relative_group"]
 

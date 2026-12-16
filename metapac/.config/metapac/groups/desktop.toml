@@ -1,0 +1,18 @@
+# [[flatpak.repos]]
+# name = "system:flathub"
+# options.url = "https://dl.flathub.org/repo/"
+#
+# [flatpak]
+# packages = [
+#   { name = "system:org.gimp.GIMP", options.remote = "flathub" },
+# ]
+
+[nix]
+packages = [
+
+]
+
+[xbps]
+packages = [
+
+]
