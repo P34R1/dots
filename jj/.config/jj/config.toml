@@ -3,14 +3,12 @@ ba = ["b", "a"]
 br = ["b", "m", "-f", "bookmarks() & ancestors(@)", "-Bt", "trunk()"]
 d = ["diff"]
 
-[git]
-sign-on-push = true
-
 [revset-aliases]
 "closest_pushable(to)" = "heads(::to & mutable() & ~description(exact:\"\") & (~empty() | merges()))\n"
 
 [revsets]
 bookmark-advance-to = "closest_pushable(@)"
+git-sign-on-push = "~signed() & mine()"
 
 [ui]
 default-command = [
