@@ -27,4 +27,6 @@ status is-interactive; and begin
 
   set -g fish_color_command blue
   set -g fish_color_quote yellow
+
+  set -gx GPG_TTY (tty)
 end
