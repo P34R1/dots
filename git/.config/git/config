@@ -32,6 +32,12 @@ insteadOf = "https://github.com/"
 email = "vincent.fortin279@gmail.com"
 name = "pearl"
 
-[signing]
-key = "F293EAC909C12FF5"
-signByDefault = true
+[commit]
+gpgsign = true
+
+[gpg]
+format = ssh
+
+[user]
+signingkey = ~/.ssh/id_ed25519.pub
+
