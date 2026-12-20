@@ -1,0 +1,18 @@
+width=50%
+height=50%
+corner-radius=25
+result-spacing=0
+
+border-width=3
+outline-width=0
+border-color=#b16286
+
+background-color=#282828BF
+text-color=#ebdbb2
+selection-color=#d79921
+
+prompt-text=> 
+num-results=10
+
+font=RobotoMono Nerd Font Propo
+

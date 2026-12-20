@@ -9,10 +9,16 @@
 
 [nix]
 packages = [
-
+  "nerd-fonts.fira-code",
+  "nerd-fonts.droid-sans-mono",
+  "nerd-fonts.roboto-mono",
+  "nerd-fonts.jetbrains-mono",
+  "maple-mono.truetype",
+  "corefonts",
 ]
 
 [xbps]
 packages = [
   "foot",
+  "tofi",
 ]
