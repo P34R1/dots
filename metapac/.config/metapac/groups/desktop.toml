@@ -15,10 +15,18 @@ packages = [
   "nerd-fonts.jetbrains-mono",
   "maple-mono.truetype",
   "corefonts",
+
+  # nix profile install github:guibou/nixGL --impure
+  "github:hyprwm/hyprnix#hyprland",
+  "github:hyprwm/hyprnix#hyprlock",
+  "github:hyprwm/hyprnix#hypridle",
 ]
 
 [xbps]
 packages = [
   "foot",
   "tofi",
+  "wl-clipboard",
+  "dunst",
+  "awww",
 ]

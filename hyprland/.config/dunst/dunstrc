@@ -1,0 +1,73 @@
+[global]
+    # Placement & size
+    follow = mouse
+    width = 350
+    origin = bottom-right
+    offset = (48, 48)
+    corner_radius = 10
+
+    # Spacing & borders
+    padding = 15
+    horizontal_padding = 15
+    frame_width = 2
+    separator_height = 2
+    separator_color = "#11111b"
+    gap_size = 6
+
+    # Text & icons
+    font = Maple Mono 10
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    ellipsize = middle
+    icon_position = left
+    min_icon_size = 50
+    max_icon_size = 60
+    icon_path = $HOME/.config/dunst/icons
+
+    # Progress bar
+    progress_bar_height = 10
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 400
+    progress_bar_corner_radius = 5
+
+    # Behavior
+    idle_threshold = 120
+    show_age_threshold = 60
+    history_length = 20
+    mouse_left_click = do_action, close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+
+[urgency_low]
+    background = "#181825"
+    foreground = "#cdd6f4"
+    highlight = "#cdd6f4"
+    frame_color = "#181825"
+    timeout = 5
+
+[urgency_normal]
+    background = "#181825"
+    foreground = "#cdd6f4"
+    highlight = "#cdd6f4"
+    frame_color = "#181825"
+    timeout = 5
+
+[urgency_critical]
+    background = "#181825"
+    foreground = "#cdd6f4"
+    highlight = "#f38ba8"
+    frame_color = "#f38ba8"
+    timeout = 0
+
+[volume]
+    appname = "Volume"
+    highlight = "#cba6f7"
+
+[backlight]
+    appname = "Backlight"
+    highlight = "#eba0ac"
+
+# vim: ft=cfg
+

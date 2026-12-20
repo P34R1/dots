@@ -1,0 +1,105 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 20,
+
+  "modules-left": [
+    "hyprland/workspaces",
+    "custom/arrow#right",
+    "hyprland/window"
+  ],
+
+  "modules-right": [
+    "custom/arrow#mpris",
+    "mpris",
+    "custom/arrow#battery",
+    "battery#BAT0",
+    "battery#BAT1",
+    "custom/arrow#memory",
+    "memory",
+    "custom/arrow#date",
+    "clock#date",
+    "custom/arrow#time",
+    "clock#time",
+    "custom/arrow#tray",
+    "tray"
+  ],
+
+  // Left Modules
+  "hyprland/workspaces": {
+    "all-outputs": true,
+    "disable-scroll": true,
+    "format": "{icon}",
+    "format-icons": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "default": ""
+    }
+  },
+
+  // Right Modules
+  "mpris": {
+    "format": "{artist} {status_icon} {title}",
+    "max-length": 40,
+    "on-scroll-up": "playerctld shift",
+    "on-scroll-down": "playerctld unshift",
+    "status-icons": {
+      "playing": "",
+      "paused": "│",
+      "stopped": "─"
+    },
+    "tooltip": false
+  },
+
+  "battery#BAT0": {
+    "bat": "BAT0",
+    "interval": 5,
+    "format": "{capacity}% ",
+    "format-charging": "{capacity}% ",
+    "states": { "warning": 50, "critical": 20 },
+    "tooltip": false
+  },
+
+  "battery#BAT1": {
+    "bat": "BAT1",
+    "interval": 5,
+    "format": "+ {capacity}%",
+    "format-charging": "+ {capacity}%",
+    "states": { "warning": 50, "critical": 20 },
+    "tooltip": false
+  },
+
+  "memory": {
+    "interval": 5,
+    "format": "Mem {}%",
+    "states": { "warning": 70, "critical": 90 },
+    "tooltip": false
+  },
+
+  "clock#date": {
+    "format": "{:%a, %b %d}",
+    "tooltip": false
+  },
+
+  "clock#time": {
+    "format": "{:%I:%M}",
+    "tooltip": false
+  },
+
+  "tray": {
+    "icon-size": 18,
+    "spacing": 10
+  },
+
+  // Powerline Separators
+  "custom/arrow#right":   { "format": "", "tooltip": false },
+  "custom/arrow#mpris":   { "format": "", "tooltip": false },
+  "custom/arrow#battery": { "format": "", "tooltip": false },
+  "custom/arrow#memory":  { "format": "", "tooltip": false },
+  "custom/arrow#date":    { "format": "", "tooltip": false },
+  "custom/arrow#time":    { "format": "", "tooltip": false },
+  "custom/arrow#tray":    { "format": "", "tooltip": false }
+}
+
