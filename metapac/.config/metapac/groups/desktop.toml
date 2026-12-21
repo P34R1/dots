@@ -30,6 +30,7 @@ packages = [
   "cliphist",
   "dunst",
   "awww",
+  "udiskie",
 
   "pipewire",
   "wireplumber",

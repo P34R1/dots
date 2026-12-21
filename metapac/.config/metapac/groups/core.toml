@@ -33,4 +33,5 @@ packages = [
   "btop",
 
   "ffmpeg",
+  "udisks2",
 ]

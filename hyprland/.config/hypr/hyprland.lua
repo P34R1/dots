@@ -96,6 +96,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("sleep 1 && waybar")
   hl.exec_cmd("hypridle")
   hl.exec_cmd("awww-daemon")
+  hl.exec_cmd("udiskie --no-tray")
 
   hl.exec_cmd("foot", { workspace = "1 silent" })
   hl.exec_cmd("zen", { workspace = "2 silent" })

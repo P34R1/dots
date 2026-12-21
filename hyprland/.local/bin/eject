@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+selection=$(udiskie-info -aqo "{ui_label}" | grep -v "/dev/sda" | fzf -m --header="Select device(s) to eject (Tab to multi-select)") || exit 1
+devices=$(echo "$selection" | cut -d ':' -f 1)
+echo "Ejecting: $devices"
+udiskie-umount -ef $devices
