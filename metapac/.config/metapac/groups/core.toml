@@ -31,4 +31,6 @@ packages = [
   "yazi",
   "glow",
   "btop",
+
+  "ffmpeg",
 ]

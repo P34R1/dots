@@ -27,6 +27,25 @@ packages = [
   "foot",
   "tofi",
   "wl-clipboard",
+  "cliphist",
   "dunst",
   "awww",
+
+  "pipewire",
+  "wireplumber",
+  "alsa-pipewire",
+  "libspa-bluetooth",
+  "playerctl",
+
+  "mesa-dri",
+  "mesa-vaapi",
+  "mesa-vdpau",
+  "vulkan-loader",
+
+  "xdg-desktop-portal",
+  "xdg-desktop-portal-gtk",
+  "xdg-desktop-portal-hyprland",
+  "grim",
+  "slurp",
+  "acpilight",
 ]

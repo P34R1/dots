@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+cliphist list | tofi | cliphist decode | wl-copy
+
