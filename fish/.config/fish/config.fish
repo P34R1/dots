@@ -29,4 +29,7 @@ status is-interactive; and begin
   set -g fish_color_quote yellow
 
   set -gx GPG_TTY (tty)
+  set -gx EDITOR nvim
+  set -gx VISUAL nvim
+  fish_add_path ~/.cargo/bin ~/.nix-profile/bin
 end
