@@ -91,12 +91,13 @@ hl.window_rule({ match = { class = ".*" }, suppress_event = "maximize" })
 
 -- Startup
 hl.on("hyprland.start", function()
+  hl.exec_cmd("pipewire")
   hl.exec_cmd("dunst")
-  hl.exec_cmd("wl-paste --type text --watch cliphist store")
-  hl.exec_cmd("sleep 1 && waybar")
   hl.exec_cmd("hypridle")
   hl.exec_cmd("awww-daemon")
   hl.exec_cmd("udiskie --no-tray")
+  hl.exec_cmd("wl-paste --type text --watch cliphist store")
+  hl.exec_cmd("sleep 1 && waybar")
 
   hl.exec_cmd("foot", { workspace = "1 silent" })
   hl.exec_cmd("zen", { workspace = "2 silent" })

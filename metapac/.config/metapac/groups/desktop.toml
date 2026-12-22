@@ -9,21 +9,12 @@
 
 [nix]
 packages = [
-  "nerd-fonts.fira-code",
-  "nerd-fonts.droid-sans-mono",
-  "nerd-fonts.roboto-mono",
-  "nerd-fonts.jetbrains-mono",
-  "maple-mono.truetype",
-  "corefonts",
 
-  # nix profile install github:guibou/nixGL --impure
-  "github:hyprwm/hyprnix#hyprland",
-  "github:hyprwm/hyprnix#hyprlock",
-  "github:hyprwm/hyprnix#hypridle",
 ]
 
 [xbps]
 packages = [
+  "librewolf",
   "foot",
   "tofi",
   "wl-clipboard",
@@ -32,6 +23,8 @@ packages = [
   "awww",
   "udiskie",
 
+  "nerd-fonts",
+
   "pipewire",
   "wireplumber",
   "alsa-pipewire",
@@ -39,13 +32,21 @@ packages = [
   "playerctl",
 
   "mesa-dri",
-  "mesa-vaapi",
-  "mesa-vdpau",
   "vulkan-loader",
+  "mesa-vulkan-intel",
+  "intel-video-accel",
 
   "xdg-desktop-portal",
   "xdg-desktop-portal-gtk",
+  "xdg-desktop-portal-wlr",
   "xdg-desktop-portal-hyprland",
+  "hyprland-guiutils",
+
+  "hyprland",
+  "hyprlock",
+  "hypridle",
+  "Waybar",
+
   "grim",
   "slurp",
   "acpilight",

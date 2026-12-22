@@ -8,9 +8,7 @@ enabled_backends = ["xbps", "nix", "cargo"]
 hostname_groups_enabled = true
 [hostname_groups]
 wsl = ["core"]
-laptop = ["core", "desktop"]
-# laptop = ["relative_group"]
-# server = ["relative_group"]
+pearl-laptop = ["core", "desktop"]
 
 [cargo]
 locked = true
