@@ -100,7 +100,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("sleep 1 && waybar")
 
   hl.exec_cmd("foot", { workspace = "1 silent" })
-  hl.exec_cmd("zen", { workspace = "2 silent" })
+  hl.exec_cmd("librewolf", { workspace = "2 silent" })
   -- hl.exec_cmd("steam", { workspace = "3 silent" })
   hl.exec_cmd("discord", { workspace = "4 silent" })
 end)
