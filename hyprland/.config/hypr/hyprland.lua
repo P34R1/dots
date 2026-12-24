@@ -84,7 +84,7 @@ end
 
 -- Window Rules
 hl.window_rule({ match = { class = "steam" }, workspace = "3 silent" })
-hl.window_rule({ match = { class = "discord" }, workspace = "4 silent" })
+hl.window_rule({ match = { class = "dev.vencord.Vesktop" }, workspace = "4 silent" })
 hl.window_rule({ match = { title = "App" }, workspace = "special:scratchpad silent" })
 hl.window_rule({ match = { class = "five" }, workspace = "5 silent" })
 hl.window_rule({ match = { class = ".*" }, suppress_event = "maximize" })
@@ -102,5 +102,5 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("foot", { workspace = "1 silent" })
   hl.exec_cmd("librewolf", { workspace = "2 silent" })
   -- hl.exec_cmd("steam", { workspace = "3 silent" })
-  hl.exec_cmd("discord", { workspace = "4 silent" })
+  hl.exec_cmd("flatpak run dev.vencord.Vesktop", { workspace = "4 silent" })
 end)

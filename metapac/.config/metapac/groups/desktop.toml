@@ -1,11 +1,7 @@
-# [[flatpak.repos]]
-# name = "system:flathub"
-# options.url = "https://dl.flathub.org/repo/"
-#
-# [flatpak]
-# packages = [
-#   { name = "system:org.gimp.GIMP", options.remote = "flathub" },
-# ]
+[flatpak]
+packages = [
+  { name = "user:dev.vencord.Vesktop", options.remote = "flathub" },
+]
 
 [nix]
 packages = [
@@ -50,4 +46,6 @@ packages = [
   "grim",
   "slurp",
   "acpilight",
+
+  "flatpak",
 ]

@@ -1,4 +1,4 @@
-enabled_backends = ["xbps", "nix", "cargo"]
+enabled_backends = ["xbps", "nix", "cargo", "flatpak"]
 
 # [hostname_enabled_backends]
 # pc = ["winget", "cargo"]
