@@ -1,11 +1,9 @@
-enabled_backends = ["xbps", "nix", "cargo", "flatpak"]
-
-# [hostname_enabled_backends]
-# pc = ["winget", "cargo"]
-# laptop = ["arch", "cargo"]
-# server = ["apt"]
+enabled_backends = ["xbps", "nix", "cargo"]
 
 hostname_groups_enabled = true
+[hostname_enabled_backends]
+pearl-laptop = ["flatpak"]
+
 [hostname_groups]
 wsl = ["core"]
 pearl-laptop = ["core", "desktop"]
