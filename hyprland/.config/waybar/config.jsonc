@@ -29,13 +29,13 @@
   "hyprland/workspaces": {
     "all-outputs": true,
     "disable-scroll": true,
+    "tooltip": false,
     "format": "{icon}",
     "format-icons": {
       "1": "",
       "2": "",
       "3": "",
-      "4": "",
-      "default": ""
+      "4": ""
     }
   },
 
