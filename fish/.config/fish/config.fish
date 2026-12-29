@@ -29,6 +29,7 @@ status is-interactive; and begin
   set -g fish_color_quote yellow
 
   set -gx GPG_TTY (tty)
+  set -gx SUDO_EDITOR $(which nvim)
   set -gx EDITOR nvim
   set -gx VISUAL nvim
 end
